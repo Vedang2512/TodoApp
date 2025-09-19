@@ -1,0 +1,9 @@
+node_modules/
+*.exe
+*.app
+*.dll
+*.pdb
+*.log
+dist/
+build/
+TodoApp-win32-x64/

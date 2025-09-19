@@ -1,0 +1,22 @@
+{
+  "name": "todo-electron-app",
+  "version": "1.0.0",
+  "description": "A full-featured Electron To-Do List app with persistent tasks, theme toggle, search, filters, and toast notifications.",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-packager . TodoApp --platform=win32 --arch=x64 --icon=icon.ico --overwrite"
+  },
+  "keywords": [
+    "electron",
+    "todo",
+    "desktop-app",
+    "productivity"
+  ],
+  "author": "Vedang Gogate",
+  "license": "MIT",
+  "devDependencies": {
+    "electron": "^25.2.1",
+    "electron-packager": "^17.1.2"
+  }
+}
